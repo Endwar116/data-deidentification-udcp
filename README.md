@@ -1,5 +1,7 @@
 # UDCP 文件去識別化工具（個資＋商業機敏）
 
+> **⚠️ 舊版，不再維護（2026-11-30）。** 這個庫是以 Dean Lin 的開源工具 [data-deidentification](https://github.com/dean9703111/data-deidentification)（MIT 授權）改寫的版本，**不是 SIC-SIT 原創技術**。SIC-SIT 的原創脫敏工具是另外重新開發的，不在這個庫。
+
 [![CI & Deploy](https://github.com/Endwar116/data-deidentification-udcp/actions/workflows/deploy.yml/badge.svg)](https://github.com/Endwar116/data-deidentification-udcp/actions)
 
 **在瀏覽器裡完成、資料不出電腦的文件去識別化工具——涵蓋個資與商業機敏。**
